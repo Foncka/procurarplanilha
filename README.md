@@ -1,0 +1,1 @@
+Projeto desenvolvido a partir de conhecimentos técnicos, com foco em realizar a busca e identificação de conteúdos no disco rígido ou em pastas previamente selecionadas, de maneira simples e eficiente.
